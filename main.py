@@ -1,6 +1,6 @@
 import os
 
-EXCUSE = "Sorry I'm late, the agenda listed me as item four, so I've been here since nine waiting to be discussed."
+EXCUSE = "Sorry I'm late, a courier delivered me to the wrong office in a box marked fragile, and they kept me in the storeroom until someone signed for me."
 
 
 def main():
